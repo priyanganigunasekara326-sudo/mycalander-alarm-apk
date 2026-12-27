@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">DayTask</string>
+    <string name="app_tagline">Your Offline Personal Assistant</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_chime_name">Crystal Chime Reminders</string>
+    <string name="channel_chime_desc">Task reminders using the Crystal Chime sound</string>
+    <string name="channel_bell_name">Gentle Bell Reminders</string>
+    <string name="channel_bell_desc">Task reminders using the Gentle Bell sound</string>
+    <string name="channel_ping_name">Crisp Ping Reminders</string>
+    <string name="channel_ping_desc">Task reminders using the Crisp Ping sound</string>
+    <string name="channel_pulse_name">Warm Pulse Reminders</string>
+    <string name="channel_pulse_desc">Task reminders using the Warm Pulse sound</string>
+    <string name="channel_classic_name">Classic Alert Reminders</string>
+    <string name="channel_classic_desc">Task reminders using the Classic Alert sound</string>
+
+    <!-- Notification Actions -->
+    <string name="action_view_task">View Task</string>
+    <string name="action_mark_completed">Done</string>
+    <string name="action_snooze_5">5m</string>
+    <string name="action_snooze_10">10m</string>
+    <string name="action_snooze_15">15m</string>
+    <string name="notification_snooze_label">Snooze:</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_daytask_logo">DayTask logo</string>
+    <string name="cd_empty_tasks">No tasks scheduled</string>
+    <string name="cd_permissions_hero">Alarm and notification reliability illustration</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_add_task">Add new task</string>
+    <string name="cd_search_tasks">Search tasks</string>
+    <string name="cd_open_calendar">Open calendar</string>
+    <string name="cd_open_settings">Open settings</string>
+</resources>
